@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Desafio de Geometria</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Tela de início -->
+    <div id="start-screen">
+        <h1>Desafio de Geometria</h1>
+        <label for="playerName">Digite seu nome:</label>
+        <input type="text" id="playerName" placeholder="Seu nome aqui">
+        <button id="startBtn">Começar</button>
+        <h3>Manual do jogo:</h3>
+        <p>1. Observe a figura geométrica no quadro azul.</p>
+        <p>2. Leia a pergunta e escolha a resposta correta.</p>
+        <p>3. Cada acerto dá pontos, quanto mais rápido, mais pontos.</p>
+        <p>4. Cada nível fica mais difícil e o tempo diminui.</p>
+    </div>
+
+    <!-- Tela do jogo -->
+    <div id="game-screen" style="display:none;">
+        <header>
+            <h2 id="playerDisplay"></h2>
+            <div class="status-bar">
+                <div id="score">Pontuação: 0</div>
+                <div id="level">Nível: 1</div>
+                <div class="timer">Tempo: <span id="time">15</span>s</div>
+            </div>
+        </header>
+
+        <main>
+            <canvas id="figure" width="250" height="250"></canvas>
+            <div id="question" class="question"></div>
+            <div class="answers">
+                <button id="ans1"></button>
+                <button id="ans2"></button>
+                <button id="ans3"></button>
+                <button id="ans4"></button>
+            </div>
+        </main>
+    </div>
+
+</div>
+
+<audio id="correctSound" src="https://www.soundjay.com/buttons/sounds/button-3.mp3"></audio>
+<audio id="wrongSound" src="https://www.soundjay.com/buttons/sounds/button-10.mp3"></audio>
+
+<script src="game.js"></script>
+</body
+<div id="hint" class="hint"></div>
+</html>
